@@ -1,0 +1,32 @@
+/* ============================================================
+      CMS DESIGN SYSTEM - DOCUMENTATION REFERENCE
+============================================================ */
+
+:root {
+    --cms-bg-color: #5DADE2;
+    --cms-primary-color: #66BB6A;
+    --cms-secondary-color: #FF9800;
+    --cms-white: #FFFFFF;
+    --cms-black: #000000;
+    --cms-light-gray: #F1F1F1;
+
+    --cms-font-primary: "Arial Black", sans-serif;
+
+    --cms-border-width: 2px;
+
+    --cms-title-font-size-compact: 36px;
+    --cms-title-font-size-desktop: 44px;
+    --cms-title-stroke-thickness: 8px;
+
+    --cms-tab-width: 94px;
+    --cms-tab-height-compact: 26px;
+    --cms-tab-height-desktop: 28px;
+    --cms-tab-corner-radius: 6px;
+
+    --cms-button-font-size: 11.5px;
+    --cms-upload-font-size: 16px;
+
+    --cms-panel-width: 160px;
+    --cms-panel-height: 185px;
+    --cms-panel-bg-opacity: 0.95;
+}
